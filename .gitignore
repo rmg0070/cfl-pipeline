@@ -1,0 +1,4 @@
+# Ignore terraform file
+/terraform/.terraform/
+/terraform/*.tfstate
+/terraform/*.tfstate.backup
